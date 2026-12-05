@@ -1,0 +1,31 @@
+{
+  "name": "apple-ads-mcp-server",
+  "version": "1.1.0",
+  "private": true,
+  "description": "Manage Apple Search Ads budgets, bids, keywords and negatives, with approvals.",
+  "homepage": "https://www.sprites.ai/mcp/apple-ads",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sprites-ai/apple-ads-mcp-server.git"
+  },
+  "license": "MIT",
+  "author": "Sprites (https://www.sprites.ai)",
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "sprites"
+  ],
+  "bin": {
+    "apple-ads-mcp-server": "bin/server.js"
+  },
+  "files": [
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mcp-remote": "0.16.7"
+  }
+}

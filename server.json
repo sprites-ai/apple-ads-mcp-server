@@ -1,10 +1,16 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "ai.sprites/apple-ads",
-  "title": "Apple Ads by Sprites",
-  "description": "Apple Ads (App Store search ads) for AI agents: reports, bids, keywords with approval.",
-  "version": "1.0.0",
+  "title": "Apple Ads (Sprites)",
+  "description": "Manage Apple Search Ads budgets, bids, keywords and negatives, with approvals.",
+  "version": "1.1.0",
   "websiteUrl": "https://www.sprites.ai/mcp/apple-ads",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.sprites.ai/mcp"
+    }
+  ],
   "repository": {
     "url": "https://github.com/sprites-ai/apple-ads-mcp-server",
     "source": "github"
@@ -18,10 +24,15 @@
       ]
     }
   ],
-  "remotes": [
+  "packages": [
     {
-      "type": "streamable-http",
-      "url": "https://mcp.sprites.ai/mcp"
+      "registryType": "mcpb",
+      "identifier": "https://github.com/sprites-ai/apple-ads-mcp-server/releases/download/v1.1.0/apple-ads-mcp-server-1.1.0.mcpb",
+      "version": "1.1.0",
+      "fileSha256": "8a6c2d940cb20e4b60cf4358cdcbb1cd85b4465be148ad60761b56c460d68331",
+      "transport": {
+        "type": "stdio"
+      }
     }
   ]
 }
